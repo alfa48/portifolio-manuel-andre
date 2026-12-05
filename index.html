@@ -4,10 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Manuel André — desenvolvedor de software (web, Android, IoT) e cadete da 42 Luanda. Projectos, skills e contacto.">
+    <meta name="author" content="Manuel André">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Manuel André — Desenvolvedor de Software">
+    <meta property="og:description" content="Manuel André — desenvolvedor de software (web, Android, IoT) e cadete da 42 Luanda. Projectos, skills e contacto.">
+    <meta property="og:image" content="imgs/background.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230E2431'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>MA</text></svg>">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <!-- Fontawesome link -->
-    <title>Manuel Andr'e</title>
+    <title>Manuel André — Desenvolvedor de Software</title>
 </head>
 
 <body>
@@ -20,7 +28,7 @@
     <!-- Navigation menu start -->
     <nav>
         <div class="navbar">
-            <div class="logo"><a href="#home" data-i18n="nav-logo">Manuel Andre'</a></div>
+            <div class="logo"><a href="#home" data-i18n="nav-logo">Manuel André</a></div>
             <ul class="menu">
                 <li><a href="#home" data-i18n="nav-home">Home</a></li>
                 <li><a href="#about" data-i18n="nav-about">Sobre</a></li>
@@ -35,9 +43,9 @@
                 </div>
             </ul>
             <div class="media-icons">
-                <a target="_blank" href="https://web.facebook.com/mtunguno"><i class="fab fa-facebook-f"></i></a>
-                <a target="_blank" href="https://www.linkedin.com/in/manuel-andr%C3%A9-1b940a282/"><i
-                        class="fab fa-linkedin"></i></a>
+                <a target="_blank" rel="noopener" aria-label="Facebook" href="https://web.facebook.com/mtunguno"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a target="_blank" rel="noopener" aria-label="LinkedIn" href="https://www.linkedin.com/in/manuel-andr%C3%A9-1b940a282/"><i
+                        class="fab fa-linkedin" aria-hidden="true"></i></a>
                 <!-- <a href=""><i class="fab fa-instagram"></i></a> -->
             </div>
         </div>
@@ -51,8 +59,8 @@
         <div class="home-content">
             <div class="text">
                 <div class="text-one" data-i18n="hero-hello">Olá,</div>
-                <div class="text-two" data-i18n="hero-iam">Sou Manuel Andre'</div>
-                <div class="text-three" data-i18n="hero-dev">Desenvelvedor de Software</div>
+                <h1 class="text-two" data-i18n="hero-iam">Sou Manuel André</h1>
+                <div class="text-three" data-i18n="hero-dev">Desenvolvedor de Software</div>
                 <div class="text-four" data-i18n="hero-cadet">Cadete da 42Luanda</div>
             </div>
             <div class="button">
@@ -70,7 +78,7 @@
             <div class="title"><span data-i18n="about-title">Sobre Mim</span></div>
             <div class="about-details">
                 <div class="right">
-                    <img src="imgs/bg_eu_line.jpg" alt="">
+                    <img src="imgs/bg_eu_line.jpg" alt="Fotografia de Manuel André">
                 </div>
                 <div class="left">
                     <div class="topic" data-i18n="about-topic">Transformando ideias em código</div>
@@ -79,7 +87,7 @@
                         em transformar desafios em realidade com criatividade e técnica. Explore o meu portfólio e veja
                         como posso ajudar o seu projeto!</p>
                     <div class="button">
-                        <button class="download-cv" data-i18n="about-download-cv">Download CV</button>
+                        <a href="cv/Manuel-Andre-CV.pdf" download class="download-cv-link"><button class="download-cv" data-i18n="about-download-cv">Download CV</button></a>
                     </div>
                 </div>
             </div>
@@ -215,9 +223,9 @@
 
     <footer>
         <div class="text">
-            <span>By Manuel Andre'</span>
+            <span>By Manuel André</span>
             <span>email: manandre@student.42luanda.com</span>
-            <span>&#169; 2024 Todos os direitos reservados</span>
+            <span>&#169; <span class="current-year">2026</span> Todos os direitos reservados</span>
         </div>
     </footer>
 

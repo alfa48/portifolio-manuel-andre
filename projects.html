@@ -4,9 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Manuel André — desenvolvedor de software (web, Android, IoT) e cadete da 42 Luanda. Projectos, skills e contacto.">
+    <meta name="author" content="Manuel André">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Manuel André — Projectos">
+    <meta property="og:description" content="Manuel André — desenvolvedor de software (web, Android, IoT) e cadete da 42 Luanda. Projectos, skills e contacto.">
+    <meta property="og:image" content="imgs/background.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230E2431'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>MA</text></svg>">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <title>Manuel Andr'e - Projectos</title>
+    <title>Manuel André — Projectos</title>
 </head>
 
 <body>
@@ -20,7 +28,7 @@
     <!-- Navigation menu start -->
     <nav class="sticky"> <!-- Always sticky on subpages for better UX -->
         <div class="navbar">
-            <div class="logo"><a href="index.html" data-i18n="nav-logo">Manuel Andre'</a></div>
+            <div class="logo"><a href="index.html" data-i18n="nav-logo">Manuel André</a></div>
             <ul class="menu">
                 <li><a href="index.html#home" data-i18n="nav-home">Home</a></li>
                 <li><a href="index.html#about" data-i18n="nav-about">Sobre</a></li>
@@ -35,9 +43,9 @@
                 </div>
             </ul>
             <div class="media-icons">
-                <a target="_blank" href="https://web.facebook.com/mtunguno"><i class="fab fa-facebook-f"></i></a>
-                <a target="_blank" href="https://www.linkedin.com/in/manuel-andr%C3%A9-1b940a282/"><i
-                        class="fab fa-linkedin"></i></a>
+                <a target="_blank" rel="noopener" aria-label="Facebook" href="https://web.facebook.com/mtunguno"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                <a target="_blank" rel="noopener" aria-label="LinkedIn" href="https://www.linkedin.com/in/manuel-andr%C3%A9-1b940a282/"><i
+                        class="fab fa-linkedin" aria-hidden="true"></i></a>
             </div>
         </div>
         <div class="menu-btn">
@@ -65,14 +73,16 @@
                     </div>
                 </div>
 
-                <!-- Project 2: Placeholder -->
-                <div class="project-card coming-soon">
+                <!-- Project 2: arrendAqui -->
+                <div class="project-card">
                     <div class="project-info">
-                        <div class="topic" data-i18n="projects-coming-soon-title">Projecto em Breve</div>
-                        <p data-i18n="projects-coming-soon-p1">A trabalhar em algo incrível. Fique atento às
-                            actualizações.</p>
+                        <div class="topic" data-i18n="projects-arrendaqui-title">arrendAqui</div>
+                        <p data-i18n="projects-arrendaqui-p">Plataforma full-stack de arrendamento em Angola que liga
+                            inquilinos e senhorios, com verificação de imóveis, contratos digitais e chat.</p>
                         <div class="button">
-                            <button disabled data-i18n="projects-dev-btn">Em desenvolvimento</button>
+                            <a target="_blank" rel="noopener" href="https://arrend-aqui.vercel.app">
+                                <button data-i18n="projects-visit-btn">Visitar Site</button>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -99,7 +109,7 @@
 
     <footer>
         <div class="text">
-            <span data-i18n="footer-text">By Manuel Andre' | tel: +244 922292854 | &#169; 2024 Todos os direitos
+            <span data-i18n="footer-text">By Manuel André | tel: +244 922292854 | &#169; <span class="current-year">2026</span> Todos os direitos
                 reservados</span>
         </div>
     </footer>
