@@ -145,45 +145,36 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Counter Animation for Skills
-const animateCounters = () => {
-    const counters = document.querySelectorAll(".counter");
-    
-    counters.forEach(counter => {
-        const target = +counter.getAttribute("data-target");
-        const customDuration = counter.getAttribute("data-duration");
-        const duration = customDuration ? +customDuration : 2000;
-        const stepTime = 20; 
-        const steps = duration / stepTime;
-        const increment = target / steps;
-        
-        let currentCount = 0;
-        
-        const updateCount = () => {
-            currentCount += increment;
-            if (currentCount < target) {
-                counter.innerText = Math.ceil(currentCount);
-                setTimeout(updateCount, stepTime);
-            } else {
-                counter.innerText = target;
-            }
+// Contadores com easing orgânico (requestAnimationFrame)
+const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const animateCounter = (el, delay = 0) => {
+    const target = +el.dataset.target;
+    if (reduceMotion) { el.textContent = target; return; }
+    const duration = 1800;
+    el.textContent = 0;
+    setTimeout(() => {
+        const start = performance.now();
+        const tick = now => {
+            const t = Math.min((now - start) / duration, 1);
+            el.textContent = Math.round(easeOutCubic(t) * target);
+            if (t < 1) requestAnimationFrame(tick);
         };
-        updateCount();
-    });
+        requestAnimationFrame(tick);
+    }, delay);
 };
 
-const observerOptions = {
-    threshold: 0.1
-};
-
-const observer = new IntersectionObserver((entries, observer) => {
+// Revela elementos ao entrar no ecrã e inicia os contadores dentro deles
+const revealObserver = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            animateCounters();
-            observer.unobserve(entry.target);
-        }
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        el.classList.add("is-visible");
+        const i = +getComputedStyle(el).getPropertyValue("--i") || 0;
+        el.querySelectorAll(".counter").forEach(c => animateCounter(c, i * 120 + 200));
+        obs.unobserve(el);
     });
-}, observerOptions);
+}, { threshold: 0.2, rootMargin: "0px 0px -40px 0px" });
 
-const skillsSection = document.querySelector(".skills");
-if (skillsSection) observer.observe(skillsSection);
+document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
