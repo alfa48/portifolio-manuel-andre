@@ -18,11 +18,11 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-    background: #F0F8FF;
+    background: #e8e5e9;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #0E2431;
+    background: #594043;
     border-radius: 12px;
     -webkit-border-radius: 12px;
     -moz-border-radius: 12px;
@@ -31,7 +31,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #594043;
+    background: #a56e61;
     border-radius: 12px;
 }
 
@@ -51,7 +51,7 @@ nav {
 
 nav.sticky {
     padding: 13px 0;
-    background: #0E2431;
+    background: #594043;
 }
 
 nav .navbar {
@@ -67,7 +67,7 @@ nav .navbar {
 nav .navbar .logo a {
     font-size: 40px;
     font-weight: 500;
-    color: #0E2431;
+    color: #594043;
     font-family: 'Ubuntu', sans-serif;
 }
 
@@ -87,7 +87,7 @@ nav .navbar .menu li {
 .navbar .menu li a {
     font-size: 18px;
     font-weight: 400;
-    color: #0E2431;
+    color: #594043;
     transition: all 0.3s ease;
     -webkit-transition: all 0.3s ease;
     -moz-transition: all 0.3s ease;
@@ -96,11 +96,11 @@ nav .navbar .menu li {
 }
 
 .navbar .menu li a:hover {
-    color: #594043;
+    color: #a56e61;
 }
 
 nav.sticky .navbar .menu li a:hover {
-    color: #594043;
+    color: #a56e61;
 }
 
 nav.sticky .navbar .menu li a {
@@ -110,7 +110,7 @@ nav.sticky .navbar .menu li a {
 .navbar .lang-switcher {
     margin-left: 15px;
     font-size: 14px;
-    color: #0E2431;
+    color: #594043;
     font-weight: 500;
     cursor: pointer;
     display: flex;
@@ -141,7 +141,7 @@ nav.sticky .navbar .lang-switcher {
 }
 
 .navbar .lang-switcher span:hover {
-    color: #594043;
+    color: #a56e61;
     text-decoration: none;
 
 }
@@ -149,7 +149,7 @@ nav.sticky .navbar .lang-switcher {
 .navbar .media-icons a {
     font-size: 18px;
     margin: 0 6px;
-    color: #0E2431;
+    color: #594043;
 }
 
 nav.sticky .media-icons a {
@@ -171,8 +171,8 @@ nav .menu-btn,
 }
 
 nav .menu-btn {
-    color: #0E2431;
-    /* background: #0E2431; */
+    color: #594043;
+    /* background: #594043; */
 }
 
 nav.sticky .menu-btn {
@@ -181,13 +181,24 @@ nav.sticky .menu-btn {
 }
 
 
-/* Home Section CSS — identidade: navy #0E2431 + branco + #F0F8FF */
+/* Home Section CSS — identidade: navy #594043 + branco + #e8e5e9 */
 
 :root {
-    --navy: #0E2431;
-    --navy-rgb: 14, 36, 49;
+    --navy: #594043;
+    --navy-rgb: 89, 64, 67;
     --white: #fff;
-    --ice: #F0F8FF;
+    --ice: #e8e5e9;
+    /* paleta src/Palette.txt */
+    --terracota: #a56e61;
+    --castanho: #594043;
+    --nevoa: #e8e5e9;
+    --rosa-velho: #bf8c83;
+    --areia: #d2a294;
+    --azul-cinza: #9aabbe;
+    --ardosia: #5f7492;
+    --cinza-azulado: #bec5d0;
+    --malva: #c6aebc;
+    --ameixa: #854c84;
 }
 
 .home {
@@ -205,7 +216,7 @@ nav.sticky .menu-btn {
     inset: 0;
     z-index: -1;
     background:
-        linear-gradient(100deg, rgba(var(--navy-rgb), 0.95) 0%, rgba(var(--navy-rgb), 0.85) 45%, rgba(var(--navy-rgb), 0.55) 100%);
+        linear-gradient(100deg, rgba(var(--navy-rgb), 0.95) 0%, rgba(var(--navy-rgb), 0.85) 45%, rgba(133, 76, 132, 0.45) 100%);
 }
 
 .home .home-content {
@@ -250,7 +261,7 @@ nav.sticky .menu-btn {
     font-size: 34px;
     font-weight: 400;
     color: var(--ice);
-    border-bottom: 3px solid var(--white);
+    border-bottom: 3px solid var(--areia);
 }
 
 .home .text-four {
@@ -262,9 +273,9 @@ nav.sticky .menu-btn {
     font-weight: 500;
     letter-spacing: 0.5px;
     color: var(--white);
-    border: 1px solid rgba(240, 248, 255, 0.45);
+    border: 1px solid rgba(232, 229, 233, 0.45);
     border-radius: 999px;
-    background: rgba(240, 248, 255, 0.08);
+    background: rgba(232, 229, 233, 0.08);
 }
 
 .home .button {
@@ -286,7 +297,8 @@ nav.sticky .menu-btn {
 
 .home .button button:hover,
 .home .button button:focus-visible {
-    background: transparent;
+    background: var(--terracota);
+    border-color: var(--terracota);
     color: var(--white);
 }
 
@@ -323,7 +335,7 @@ section .title {
     display: flex;
     justify-content: center;
     margin: 20px;
-    color: #0E2431;
+    color: #594043;
 }
 
 section .title span {
@@ -393,12 +405,12 @@ section .title span::after{
 section .topic {
     font-size: 25px;
     font-weight: 500;
-    color: #0E2431;
+    color: #594043;
     margin-bottom: 10px;
 }
 
 .about .about-details .left p {
-    color: #0E2431;
+    color: #594043;
     text-align: justify;
 }
 
@@ -412,7 +424,7 @@ section .button {
 
 section .button button {
     outline: none;
-    background: #0E2431;
+    background: #594043;
     color: #fff;
     font-size: 25px;
     font-weight: 500;
@@ -431,16 +443,16 @@ section .button button {
 }
 
 section .button button:hover {
-    color: #0E2431;
+    color: #594043;
     background: #fff;
-    border-color: #0E2431;
+    border-color: #594043;
 }
 
 
 /* My Skills CSS */
 
 .skills {
-    background: #F0F8FF;
+    background: #e8e5e9;
 }
 
 .skills .content {
@@ -449,7 +461,7 @@ section .button button:hover {
 
 .skills .skills-details {
     width: 100%;
-    /* border: 3px solid #594043; */
+    /* border: 3px solid #a56e61; */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -460,7 +472,7 @@ section .button button:hover {
 }
 
 .skills .skills-details p {
-    color: #0E2431;
+    color: #594043;
     text-align: justify;
 }
 
@@ -472,14 +484,14 @@ section .button button:hover {
 
 .skills-details .left .experience .num {
     font-size: 80px;
-    color: #0E2431;
+    color: #594043;
     font-family: 500;
 }
 
 .skills-details .left .experience .exp {
     margin-left: 10px;
     font-size: 18px;
-    color: #0E2431;
+    color: #594043;
     font-family: 500;
 }
 
@@ -495,13 +507,13 @@ section .button button:hover {
 }
 
 .skills .skills-details .boxes .topic {
-    color: #0E2431;
+    color: #594043;
     text-align: center;
 }
 
 .skills .skills-details .boxes .num {
     font-size: 80px;
-    color: #0E2431;
+    color: #594043;
     font-weight: 500;
     text-align: center;
 }
@@ -543,7 +555,7 @@ section .button button:hover {
 }
 
 .service .boxes .box:hover {
-    background: #0E2431;
+    background: #594043;
     color: #fff;
 }
 
@@ -551,7 +563,7 @@ section .button button:hover {
     height: 50px;
     width: 50px;
     color: #fff;
-    background: #0E2431;
+    background: #594043;
     text-align: center;
     line-height: 50px;
     margin: 0 auto 10px auto;
@@ -568,12 +580,12 @@ section .button button:hover {
 }
 
 /* .service .boxes .box:hover .icon{
-    background: #0E2431;
+    background: #594043;
 } */
 
 /* Contact Me CSS */
 .contact {
-    background: #F0F8FF;
+    background: #e8e5e9;
 }
 
 .contact .text {
@@ -584,7 +596,7 @@ section .button button:hover {
 
 /* Footer CSS */
 footer {
-    background: #0E2431;
+    background: #594043;
     text-align: center;
     padding: 15px 0;
     font-family: 'Ubuntu', sans-serif;
@@ -613,7 +625,7 @@ footer .text {
     bottom: 20px;
     right: 20px;
     padding: 10px 12px;
-    background: #0E2431;
+    background: #594043;
     color: #fff;
     font-size: 18px;
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
@@ -705,7 +717,7 @@ footer .text {
 
     .skills-details .left .experience .num {
         font-size: 50px;
-        color: #0E2431;
+        color: #594043;
         font-family: 500;
     }
 
@@ -743,7 +755,7 @@ footer .text {
         height: 100vh;
         max-width: 400px;
         width: 100%;
-        background: #0E2431;
+        background: #594043;
         flex-direction: column;
         align-items: center;
         padding-top: 60px;
@@ -794,7 +806,7 @@ footer .text {
     }
 
     .home::before {
-        background: rgba(14, 36, 49, 0.88);
+        background: rgba(89, 64, 67, 0.88);
     }
 
     .skills-details .left .experience .num {
@@ -871,7 +883,7 @@ footer .text {
 .projects-page .project-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 25px rgba(0, 10, 0, 0.15);
-    border-color: #0E2431;
+    border-color: #594043;
 }
 
 .projects-page .project-card.coming-soon {
@@ -882,7 +894,7 @@ footer .text {
 .projects-page .project-info .topic {
     font-size: 22px;
     font-weight: 600;
-    color: #0E2431;
+    color: #594043;
     margin-bottom: 10px;
 }
 
@@ -911,7 +923,7 @@ footer .text {
 }
 
 .projects-page .back-home a {
-    color: #0E2431;
+    color: #594043;
     font-size: 18px;
     font-weight: 500;
     transition: all 0.3s ease;
@@ -920,7 +932,7 @@ footer .text {
 }
 
 .projects-page .back-home a:hover {
-    color: #594043;
+    color: #a56e61;
 }
 
 .projects-page .back-home i {
@@ -951,7 +963,7 @@ footer .text {
     font-size: 13px;
     padding: 3px 10px;
     border-radius: 20px;
-    background: #F0F8FF;
-    color: #0E2431;
-    border: 1px solid #d6e4f0;
+    background: #e8e5e9;
+    color: #594043;
+    border: 1px solid #bec5d0;
 }
