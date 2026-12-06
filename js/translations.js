@@ -17,7 +17,7 @@ window.translations = {
         "about-download-cv": "Download CV",
         "skills-topic": "Skills",
         "skills-p": "Experiência sólida em desenvolvimento Web, aplicações Android, IoT e automação industrial com PLCs. Focado em criar soluções práticas, escaláveis e inovadoras para diversos setores.",
-        "skills-exp": "anos de <br>experiencias",
+        "skills-exp": "anos de <br>experiência",
         "skills-programmer": "Programador",
         "service-title": "Serviços",
         "service-web-topic": "Desenvolvimento Web",

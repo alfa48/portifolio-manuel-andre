@@ -79,10 +79,16 @@
         <div class="content">
             <div class="title"><span data-i18n="about-title">Sobre Mim</span></div>
             <div class="about-details">
-                <div class="right">
-                    <img src="imgs/bg_eu_line.jpg" alt="Fotografia de Manuel André">
+                <div class="right reveal">
+                    <div class="portrait">
+                        <span class="blob" aria-hidden="true"></span>
+                        <picture>
+                            <source srcset="imgs/manuel-retrato.webp" type="image/webp">
+                            <img src="imgs/manuel-retrato.jpg" alt="Fotografia de Manuel André" width="800" height="1000" loading="lazy">
+                        </picture>
+                    </div>
                 </div>
-                <div class="left">
+                <div class="left reveal">
                     <div class="topic" data-i18n="about-topic">Transformando ideias em código</div>
                     <p data-i18n="about-p">Desenvolvedor apaixonado por criar soluções digitais eficientes em web,
                         mobile e desktop. Focado
@@ -103,44 +109,72 @@
                 <span data-i18n="skills-programmer">Programador</span>
             </div>
             <div class="skills-details">
-                <div class="left">
+                <div class="left reveal">
                     <div class="topic" data-i18n="skills-topic">Skills</div>
                     <p data-i18n="skills-p">Experiência sólida em desenvolvimento Web, aplicações Android, IoT e
                         automação industrial com
                         PLCs. Focado em criar soluções práticas, escaláveis e inovadoras para diversos setores.</p>
                     <div class="experience">
-                        <div class="num counter" data-target="6">6</div>
-                        <div class="exp" data-i18n="skills-exp">anos de <br>experiencias</div>
+                        <div class="num"><span class="counter" data-target="6">6</span><small>+</small></div>
+                        <div class="exp" data-i18n="skills-exp">anos de <br>experiência</div>
                     </div>
                 </div>
-                <div class="boxes">
-                    <div class="box">
-                        <div class="topic">HTML</div>
-                        <div class="num counter" data-target="90">90</div>
+                <div class="rings">
+                    <div class="skill reveal" style="--p:90;--i:0">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="track" cx="60" cy="60" r="52"></circle>
+                            <circle class="bar" cx="60" cy="60" r="52" pathLength="100"></circle>
+                        </svg>
+                        <div class="value"><span class="counter" data-target="90">90</span><small>%</small></div>
+                        <div class="name">HTML</div>
                     </div>
-                    <div class="box">
-                        <div class="topic">CSS</div>
-                        <div class="num counter" data-target="60">60</div>
+                    <div class="skill reveal" style="--p:60;--i:1">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="track" cx="60" cy="60" r="52"></circle>
+                            <circle class="bar" cx="60" cy="60" r="52" pathLength="100"></circle>
+                        </svg>
+                        <div class="value"><span class="counter" data-target="60">60</span><small>%</small></div>
+                        <div class="name">CSS</div>
                     </div>
-                    <div class="box">
-                        <div class="topic">node.js</div>
-                        <div class="num counter" data-target="55">55</div>
+                    <div class="skill reveal" style="--p:55;--i:2">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="track" cx="60" cy="60" r="52"></circle>
+                            <circle class="bar" cx="60" cy="60" r="52" pathLength="100"></circle>
+                        </svg>
+                        <div class="value"><span class="counter" data-target="55">55</span><small>%</small></div>
+                        <div class="name">Node.js</div>
                     </div>
-                    <div class="box">
-                        <div class="topic">PHP</div>
-                        <div class="num counter" data-target="40">40</div>
+                    <div class="skill reveal" style="--p:40;--i:3">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="track" cx="60" cy="60" r="52"></circle>
+                            <circle class="bar" cx="60" cy="60" r="52" pathLength="100"></circle>
+                        </svg>
+                        <div class="value"><span class="counter" data-target="40">40</span><small>%</small></div>
+                        <div class="name">PHP</div>
                     </div>
-                    <div class="box">
-                        <div class="topic">JAVA</div>
-                        <div class="num counter" data-target="90" data-duration="4000">90</div>
+                    <div class="skill reveal" style="--p:90;--i:4">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="track" cx="60" cy="60" r="52"></circle>
+                            <circle class="bar" cx="60" cy="60" r="52" pathLength="100"></circle>
+                        </svg>
+                        <div class="value"><span class="counter" data-target="90">90</span><small>%</small></div>
+                        <div class="name">Java</div>
                     </div>
-                    <div class="box">
-                        <div class="topic">Android</div>
-                        <div class="num counter" data-target="80" data-duration="4000">80</div>
+                    <div class="skill reveal" style="--p:80;--i:5">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="track" cx="60" cy="60" r="52"></circle>
+                            <circle class="bar" cx="60" cy="60" r="52" pathLength="100"></circle>
+                        </svg>
+                        <div class="value"><span class="counter" data-target="80">80</span><small>%</small></div>
+                        <div class="name">Android</div>
                     </div>
-                    <div class="box">
-                        <div class="topic">IoT</div>
-                        <div class="num counter" data-target="70" data-duration="5000">70</div>
+                    <div class="skill reveal" style="--p:70;--i:6">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="track" cx="60" cy="60" r="52"></circle>
+                            <circle class="bar" cx="60" cy="60" r="52" pathLength="100"></circle>
+                        </svg>
+                        <div class="value"><span class="counter" data-target="70">70</span><small>%</small></div>
+                        <div class="name">IoT</div>
                     </div>
                 </div>
             </div>
